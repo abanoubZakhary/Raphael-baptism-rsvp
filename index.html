@@ -519,7 +519,7 @@
       lines.push("Fasting: " + fasting);
     }
     if(code){ lines.push("Invite code: " + code); }
-    lines.push("Language: " + current);
+    
 
     window.open("https://wa.me/" + HOST_PHONE + "?text=" + encodeURIComponent(lines.join("\n")), "_blank");
 
